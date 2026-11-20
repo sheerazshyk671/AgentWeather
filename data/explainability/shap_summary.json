@@ -1,0 +1,98 @@
+{
+  "temperature_c": {
+    "top_features": {
+      "temperature_c": 1.2319,
+      "temperature_c_lag_24h": 0.1338,
+      "relative_humidity_rolling_24h_mean": 0.1092,
+      "temperature_c_rolling_24h_std": 0.1004,
+      "hour_cos": 0.0733,
+      "aqi_lag_24h": 0.0548,
+      "temperature_c_lag_1h": 0.0544,
+      "relative_humidity_lag_24h": 0.0464,
+      "aqi_rolling_24h_mean": 0.0338,
+      "relative_humidity": 0.0337
+    },
+    "most_influential_feature": "temperature_c",
+    "explanation_summary": "Top predictor for temperature_c is temperature_c (SHAP importance: 1.2319)"
+  },
+  "relative_humidity": {
+    "top_features": {
+      "relative_humidity": 9.9905,
+      "temperature_c_rolling_24h_mean": 2.1529,
+      "relative_humidity_rolling_3h_mean": 1.3105,
+      "hour": 1.0475,
+      "uv_index": 1.0292,
+      "relative_humidity_lag_24h": 0.7091,
+      "hour_cos": 0.5161,
+      "relative_humidity_lag_1h": 0.455,
+      "day_of_week": 0.436,
+      "aqi_rolling_6h_mean": 0.3747
+    },
+    "most_influential_feature": "relative_humidity",
+    "explanation_summary": "Top predictor for relative_humidity is relative_humidity (SHAP importance: 9.9905)"
+  },
+  "precipitation_mm": {
+    "top_features": {
+      "temperature_c_rolling_24h_std": 0.0663,
+      "month_sin": 0.0636,
+      "relative_humidity_rolling_24h_std": 0.0151,
+      "wind_direction_deg": 0.014,
+      "wind_speed_kmh_rolling_6h_mean": 0.0081,
+      "temperature_c_rolling_6h_mean": 0.0063,
+      "day_of_week": 0.0056,
+      "temperature_c": 0.0055,
+      "precipitation_mm": 0.005,
+      "wind_speed_kmh_lag_1h": 0.005
+    },
+    "most_influential_feature": "temperature_c_rolling_24h_std",
+    "explanation_summary": "Top predictor for precipitation_mm is temperature_c_rolling_24h_std (SHAP importance: 0.0663)"
+  },
+  "wind_speed_kmh": {
+    "top_features": {
+      "wind_speed_kmh": 1.5784,
+      "temperature_c_lag_24h": 0.9062,
+      "temperature_c_rolling_24h_mean": 0.5079,
+      "day_of_week": 0.4645,
+      "wind_speed_kmh_rolling_3h_mean": 0.3477,
+      "temperature_c_rolling_6h_mean": 0.3269,
+      "wind_speed_kmh_rolling_24h_mean": 0.2444,
+      "wind_direction_deg": 0.199,
+      "aqi_rolling_6h_mean": 0.1803,
+      "wind_speed_kmh_rolling_24h_std": 0.176
+    },
+    "most_influential_feature": "wind_speed_kmh",
+    "explanation_summary": "Top predictor for wind_speed_kmh is wind_speed_kmh (SHAP importance: 1.5784)"
+  },
+  "uv_index": {
+    "top_features": {
+      "uv_index": 1.3326,
+      "hour_cos": 0.4627,
+      "relative_humidity_lag_24h": 0.1158,
+      "day_of_week": 0.0871,
+      "temperature_c_rolling_24h_mean": 0.0742,
+      "hour": 0.0604,
+      "month_sin": 0.0566,
+      "month": 0.0551,
+      "relative_humidity_rolling_6h_mean": 0.0534,
+      "relative_humidity_rolling_24h_mean": 0.0513
+    },
+    "most_influential_feature": "uv_index",
+    "explanation_summary": "Top predictor for uv_index is uv_index (SHAP importance: 1.3326)"
+  },
+  "aqi": {
+    "top_features": {
+      "month_cos": 14.7501,
+      "aqi": 3.0141,
+      "aqi_lag_24h": 1.9835,
+      "hour": 1.5296,
+      "pm25": 1.5289,
+      "aqi_rolling_3h_mean": 0.9542,
+      "temperature_c_rolling_24h_mean": 0.7794,
+      "day_of_week": 0.5156,
+      "wind_speed_kmh": 0.4785,
+      "temperature_c_lag_24h": 0.4737
+    },
+    "most_influential_feature": "month_cos",
+    "explanation_summary": "Top predictor for aqi is month_cos (SHAP importance: 14.7501)"
+  }
+}

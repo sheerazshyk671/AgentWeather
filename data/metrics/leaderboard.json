@@ -1,0 +1,194 @@
+[
+  {
+    "metric": "temperature_c",
+    "model_family": "Naive Baseline",
+    "model_name": "Persistence (24h lag)",
+    "rmse": 0.9425,
+    "mae": 0.6521,
+    "r2": 0.9083
+  },
+  {
+    "metric": "relative_humidity",
+    "model_family": "Naive Baseline",
+    "model_name": "Persistence (24h lag)",
+    "rmse": 9.6252,
+    "mae": 6.6198,
+    "r2": 0.7349
+  },
+  {
+    "metric": "precipitation_mm",
+    "model_family": "Naive Baseline",
+    "model_name": "Persistence (24h lag)",
+    "rmse": 0.0149,
+    "mae": 0.002,
+    "r2": -0.9681
+  },
+  {
+    "metric": "wind_speed_kmh",
+    "model_family": "Naive Baseline",
+    "model_name": "Persistence (24h lag)",
+    "rmse": 4.015,
+    "mae": 3.0509,
+    "r2": 0.6449
+  },
+  {
+    "metric": "uv_index",
+    "model_family": "Naive Baseline",
+    "model_name": "Persistence (24h lag)",
+    "rmse": 1.0713,
+    "mae": 0.4056,
+    "r2": 0.9025
+  },
+  {
+    "metric": "aqi",
+    "model_family": "Naive Baseline",
+    "model_name": "Persistence (24h lag)",
+    "rmse": 13.4721,
+    "mae": 10.3869,
+    "r2": 0.8017
+  },
+  {
+    "metric": "temperature_c",
+    "model_family": "Statistical",
+    "model_name": "SARIMAX(2,1,2)",
+    "rmse": 3.2663,
+    "mae": 2.4854,
+    "r2": -0.1018
+  },
+  {
+    "metric": "relative_humidity",
+    "model_family": "Statistical",
+    "model_name": "SARIMAX(2,1,2)",
+    "rmse": 21.3375,
+    "mae": 15.6542,
+    "r2": -0.3026
+  },
+  {
+    "metric": "precipitation_mm",
+    "model_family": "Statistical",
+    "model_name": "SARIMAX(2,1,2)",
+    "rmse": 0.0107,
+    "mae": 0.0012,
+    "r2": -0.0125
+  },
+  {
+    "metric": "wind_speed_kmh",
+    "model_family": "Statistical",
+    "model_name": "SARIMAX(2,1,2)",
+    "rmse": 7.7058,
+    "mae": 6.0788,
+    "r2": -0.3082
+  },
+  {
+    "metric": "uv_index",
+    "model_family": "Statistical",
+    "model_name": "SARIMAX(2,1,2)",
+    "rmse": 4.5331,
+    "mae": 2.9625,
+    "r2": -0.7454
+  },
+  {
+    "metric": "aqi",
+    "model_family": "Statistical",
+    "model_name": "SARIMAX(2,1,2)",
+    "rmse": 34.6929,
+    "mae": 25.1985,
+    "r2": -0.3151
+  },
+  {
+    "metric": "temperature_c",
+    "model_family": "Classical ML",
+    "model_name": "XGBoost",
+    "rmse": 1.0989,
+    "mae": 0.7356,
+    "r2": 0.8753
+  },
+  {
+    "metric": "relative_humidity",
+    "model_family": "Classical ML",
+    "model_name": "XGBoost",
+    "rmse": 10.8586,
+    "mae": 7.8562,
+    "r2": 0.6627
+  },
+  {
+    "metric": "precipitation_mm",
+    "model_family": "Classical ML",
+    "model_name": "XGBoost",
+    "rmse": 1.2556,
+    "mae": 0.7916,
+    "r2": -13976.6669
+  },
+  {
+    "metric": "wind_speed_kmh",
+    "model_family": "Classical ML",
+    "model_name": "XGBoost",
+    "rmse": 6.212,
+    "mae": 4.7899,
+    "r2": 0.1498
+  },
+  {
+    "metric": "uv_index",
+    "model_family": "Classical ML",
+    "model_name": "XGBoost",
+    "rmse": 1.3223,
+    "mae": 0.759,
+    "r2": 0.8515
+  },
+  {
+    "metric": "aqi",
+    "model_family": "Classical ML",
+    "model_name": "XGBoost",
+    "rmse": 25.3794,
+    "mae": 19.7806,
+    "r2": 0.2962
+  },
+  {
+    "metric": "temperature_c",
+    "model_family": "Deep Learning",
+    "model_name": "LSTM(32,1)",
+    "rmse": 11.1544,
+    "mae": 9.4186,
+    "r2": -11.8489
+  },
+  {
+    "metric": "relative_humidity",
+    "model_family": "Deep Learning",
+    "model_name": "LSTM(32,1)",
+    "rmse": 51.9868,
+    "mae": 48.758,
+    "r2": -6.7322
+  },
+  {
+    "metric": "precipitation_mm",
+    "model_family": "Deep Learning",
+    "model_name": "LSTM(32,1)",
+    "rmse": 0.8734,
+    "mae": 0.5891,
+    "r2": -6762.5867
+  },
+  {
+    "metric": "wind_speed_kmh",
+    "model_family": "Deep Learning",
+    "model_name": "LSTM(32,1)",
+    "rmse": 6.3345,
+    "mae": 5.2268,
+    "r2": 0.116
+  },
+  {
+    "metric": "uv_index",
+    "model_family": "Deep Learning",
+    "model_name": "LSTM(32,1)",
+    "rmse": 2.8555,
+    "mae": 2.039,
+    "r2": 0.3074
+  },
+  {
+    "metric": "aqi",
+    "model_family": "Deep Learning",
+    "model_name": "LSTM(32,1)",
+    "rmse": 96.7826,
+    "mae": 90.2758,
+    "r2": -9.2349
+  }
+]

@@ -1,0 +1,65 @@
+name: Hourly Data Ingestion & AgentWeather Pipeline
+
+on:
+  schedule:
+    # Runs at minute 5 of every hour (UTC)
+    - cron: "5 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  hourly-ingest-and-agents:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install python-dotenv requests pandas numpy pyarrow scikit-learn xgboost joblib scipy hopsworks confluent-kafka langgraph langchain-core langchain-groq google-genai
+
+      - name: Run hourly ingestion, Hopsworks upload & LangGraph agents
+        env:
+          OPENWEATHER_API_KEY: ${{ secrets.OPENWEATHER_API_KEY }}
+          AQICN_API_TOKEN: ${{ secrets.AQICN_API_TOKEN }}
+          HOPSWORKS_API_KEY: ${{ secrets.HOPSWORKS_API_KEY }}
+          HOPSWORKS_PROJECT_NAME: ${{ secrets.HOPSWORKS_PROJECT_NAME }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          python -m src.hourly_run
+
+      - name: Trigger drift retraining if needed
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          DRIFT=$(python -c "import json, os; p='data/ledger/latest_agent_state.json'; print('true' if os.path.exists(p) and json.load(open(p)).get('drift_data',{}).get('retrain_triggered') else 'false')")
+          echo "Drift detected: $DRIFT"
+          if [ "$DRIFT" = "true" ]; then
+            echo "Dispatching daily_training.yml due to drift..."
+            gh workflow run daily_training.yml --ref "${{ github.ref_name }}" || true
+          fi
+
+      - name: Commit updated ledgers and agent state
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ledger/ || true
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(hourly): update forecasts, alerts, report & drift logs [skip ci]"
+            git push
+          else
+            echo "No ledger changes to commit."
+          fi

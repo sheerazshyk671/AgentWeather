@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-31T09:50:22.953077+00:00",
+  "timestamp": "2026-12-31T17:10:16.546729+00:00",
   "forecasts": {
-    "temperature_c": 22.24,
-    "relative_humidity": 34.67,
-    "precipitation_mm": 0.18,
-    "wind_speed_kmh": 17.46,
-    "uv_index": 4.51,
-    "aqi": 144.22
+    "temperature_c": 19.62,
+    "relative_humidity": 53.25,
+    "precipitation_mm": 0.11,
+    "wind_speed_kmh": 17.34,
+    "uv_index": 0.0,
+    "aqi": 147.31
   },
   "alerts_data": {
     "has_alerts": false,

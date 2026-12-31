@@ -168,19 +168,25 @@ tab_report, tab_agents, tab_models, tab_eda, tab_monitoring = st.tabs([
 with tab_report:
     st.subheader("24-Hour Ahead Forecast — All Six Metrics")
 
-    cols = st.columns(6)
-    for idx, (key, (label, unit, icon)) in enumerate(METRIC_LABELS.items()):
-        val = forecasts.get(key)
-        display_val = f"{val}{unit}" if val is not None else "N/A"
-        delta_text = None
-        if key == "aqi" and val is not None:
-            cat, _ = aqi_badge(float(val))
-            delta_text = cat
-        elif key == "uv_index" and val is not None:
-            delta_text = uv_badge(float(val))
+    metric_items = list(METRIC_LABELS.items())
+    for row_start in range(0, len(metric_items), 3):
+        cols = st.columns(3)
+        for col, (key, (label, unit, icon)) in zip(cols, metric_items[row_start:row_start + 3]):
+            val = forecasts.get(key)
+            if val is not None:
+                unit_sep = " " if unit in ("mm", "km/h") else ""
+                display_val = f"{val}{unit_sep}{unit}"
+            else:
+                display_val = "N/A"
+            delta_text = None
+            if key == "aqi" and val is not None:
+                cat, _ = aqi_badge(float(val))
+                delta_text = cat
+            elif key == "uv_index" and val is not None:
+                delta_text = uv_badge(float(val))
 
-        with cols[idx]:
-            st.metric(label=f"{icon} {label}", value=display_val, delta=delta_text)
+            with col:
+                st.metric(label=f"{icon} {label}", value=display_val, delta=delta_text)
 
     if forecasts.get("aqi") is not None:
         aqi_val = float(forecasts["aqi"])

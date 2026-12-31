@@ -1,21 +1,21 @@
 {
-  "timestamp": "2026-11-20T18:45:22.814293+00:00",
+  "timestamp": "2026-12-31T09:50:22.953077+00:00",
   "forecasts": {
-    "temperature_c": 20.07,
-    "relative_humidity": 45.0,
-    "precipitation_mm": 0.0,
-    "wind_speed_kmh": 5.54,
-    "uv_index": 0.0,
-    "aqi": 168.0
+    "temperature_c": 22.24,
+    "relative_humidity": 34.67,
+    "precipitation_mm": 0.18,
+    "wind_speed_kmh": 17.46,
+    "uv_index": 4.51,
+    "aqi": 144.22
   },
   "alerts_data": {
-    "has_alerts": true,
-    "hazards_detected": [
-      "UNHEALTHY AIR QUALITY (AQI: 168.0): Airborne PM2.5 elevated."
-    ],
-    "alert_text": "### General Public\n*   **Limit Outdoor Exposure:** Minimize time spent outdoors; if you must go out, keep activities low-intensity and duration short to reduce inhalation of elevated PM2.5.\n*   **Indoor Air Management:** Keep windows and doors closed to prevent outdoor pollutants from entering your home or office; if available, run air purifiers with HEPA filters.\n*   **Protective Gear:** Wear a well-fitted N95 or KN95 mask when traveling or stepping outside, as standard cloth masks offer negligible protection against fine particulate matter.\n*   **Commute Adjustments:** Consider working from home if possible; if commuting is essential, avoid driving with windows open and use the vehicle\u2019s recirculation mode to filter incoming air.\n\n### Sensitive Groups\n*   **Medication Readiness:** Asthma and COPD patients must carry quick-relief inhalers at all times and adhere strictly to prescribed maintenance medication regimens.\n*   **Strict Indoor Confinement:** Children, the elderly, and those with pre-existing respiratory or cardiovascular conditions should remain indoors in a clean, filtered environment to avoid triggering acute episodes.\n*   **Hydration and Monitoring:** Increase water intake to help clear airways; monitor for symptoms such as persistent coughing, chest tightness, or shortness of breath, and seek immediate medical attention if symptoms worsen.\n*   **Avoid Irritants:** Eliminate indoor sources of additional pollution, such as smoking, burning candles, or using gas stoves without proper ventilation, to keep indoor air quality as high as possible.\n\n### Outdoor Workers\n*   **Mandatory Respiratory Protection:** Delivery riders, traffic wardens, and construction workers must wear N95/KN95 masks continuously during duty hours; replace masks if they become damp or damaged.\n*   **Work-Rest Cycles:** Implement frequent short breaks in clean, air-conditioned, or filtered indoor spaces to allow the body to recover from particulate load; avoid high-intensity exertion during peak pollution hours.\n*   **Hygiene Protocols:** Wash hands and face frequently upon returning to break areas to remove settled particulate matter; avoid touching the face while wearing the mask.\n*   **Health Surveillance:** Supervisors should monitor workers for signs of respiratory distress or fatigue; provide immediate access to first aid and medical support if any worker exhibits difficulty breathing or dizziness."
+    "has_alerts": false,
+    "hazards_detected": [],
+    "general_public_alert": "Normal weather and air quality conditions expected for Karachi. No major hazards.",
+    "sensitive_groups_alert": "Safe to enjoy normal outdoor activities.",
+    "outdoor_workers_alert": "Standard precautions applicable."
   },
-  "weather_report": "**[ON AIR: KARACHI EVENING WEATHER BULLETIN]**\n\n**1. HEADLINE**\n**\"Still Air, Heavy Breath: Karachi Faces Calm but Unhealthy Conditions Tonight\"**\n\n**2. MORNING TO EVENING OUTLOOK**\nGood evening, Karachi. I am [Your Name], your Senior Chief Meteorologist.\n\nLet\u2019s look at the day that has just passed. The city experienced a notably quiet atmospheric profile. With wind speeds holding steady at a mere 5.54 kilometers per hour, we saw minimal dispersion of pollutants throughout the day. The temperature has settled at a mild 20.07\u00b0C, with humidity sitting at a comfortable 45%.\n\nThere was no precipitation recorded\u20140.0 millimeters\u2014meaning the skies remained dry. As the sun has set, the UV Index has dropped to zero, signaling the end of solar activity. However, the lack of wind is the defining feature of tonight\u2019s weather, creating a stagnant layer over the metropolis.\n\n**3. AIR QUALITY & HEALTH FOCUS**\nNow, turning to the critical part of our report: the air we are breathing.\n\nOur monitoring stations are currently registering an Air Quality Index (AQI) of **168**. This places Karachi firmly in the **\"Unhealthy\"** category. The primary driver here is elevated PM2.5 particulate matter.\n\nWhy is this significant tonight? In typical coastal scenarios, we rely on the sea breeze to flush out urban smog. However, with wind speeds so low, that natural ventilation mechanism is effectively paused. The stagnant air is trapping vehicular emissions and industrial particulates close to ground level. While the temperature is mild, the atmospheric \"weight\" is heavy. For those sensitive to respiratory issues, this is not just a number on a screen; it is a tangible condition affecting lung capacity and comfort.\n\n**4. KEY TAKEAWAY FOR CITIZENS**\nHere is your actionable advice for the evening:\n\n**Keep windows closed and limit outdoor exertion.**\n\nGiven the stagnant air and elevated PM2.5 levels, do not open your windows to \"let in fresh air,\" as the outside air is currently more polluted than the filtered indoor air. If you must step out, wear an N95 or KN95 mask. Hydrate well, and if you suffer from asthma or COPD, keep your inhalers within reach.\n\nWe will continue to monitor the wind patterns overnight. I hope for a stronger breeze by tomorrow morning to help clear this haze.\n\nStay safe, stay informed, and take care of your health.\n\n**[END OF BROADCAST]**",
+  "weather_report": "",
   "drift_data": {
     "drift_detected": true,
     "drift_events": [
@@ -46,5 +46,5 @@
     ],
     "retrain_triggered": true
   },
-  "is_daily_run": true
+  "is_daily_run": false
 }

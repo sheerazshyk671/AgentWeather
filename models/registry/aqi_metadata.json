@@ -1,0 +1,10 @@
+{
+  "metric": "aqi",
+  "model_name": "XGBoost",
+  "metrics": {
+    "rmse": 25.3794,
+    "mae": 19.7806,
+    "r2": 0.2962
+  },
+  "feature_count": 44
+}

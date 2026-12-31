@@ -65,7 +65,7 @@ def should_run_weather_report(state: AgentWeatherState) -> str:
     has_alerts = state.get("alerts_data", {}).get("has_alerts", False)
     is_daily = state.get("is_daily_run", False)
 
-    if has_alerts or is_daily:
+    if has_alerts or is_daily or not state.get("weather_report"):
         return "weather_report_node"
     return END
 
@@ -108,12 +108,23 @@ def run_agentweather_pipeline(latest_features: Dict[str, Any], is_daily_run: boo
 
     graph = build_agentweather_graph()
 
+    # Preserve the last generated weather report so non-daily/no-alert hourly runs
+    # don't wipe it out from the dashboard
+    state_path = "data/ledger/latest_agent_state.json"
+    previous_report = ""
+    if os.path.exists(state_path):
+        try:
+            with open(state_path, "r") as f:
+                previous_report = json.load(f).get("weather_report", "") or ""
+        except Exception:
+            previous_report = ""
+
     initial_state: AgentWeatherState = {
         "timestamp": datetime.now(timezone.utc).isoformat(),
         "latest_features_dict": latest_features,
         "forecasts": {},
         "alerts_data": {},
-        "weather_report": "",
+        "weather_report": previous_report,
         "drift_data": {},
         "is_daily_run": is_daily_run
     }

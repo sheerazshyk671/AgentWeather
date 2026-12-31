@@ -12,10 +12,17 @@ Sections:
 
 import json
 import os
+import sys
+from pathlib import Path
 import pandas as pd
 import plotly.express as px
 import plotly.graph_objects as go
 import streamlit as st
+
+# Ensure project root is on sys.path when launched via `streamlit run app/dashboard.py`
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+if str(PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(PROJECT_ROOT))
 
 st.set_page_config(
     page_title="AgentWeather | Karachi 24h Forecast",

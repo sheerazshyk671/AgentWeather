@@ -59,9 +59,9 @@
     "metric": "relative_humidity",
     "model_family": "Statistical",
     "model_name": "SARIMAX(2,1,2)",
-    "rmse": 21.3375,
-    "mae": 15.6542,
-    "r2": -0.3026
+    "rmse": 21.3449,
+    "mae": 15.671,
+    "r2": -0.3035
   },
   {
     "metric": "precipitation_mm",
@@ -117,7 +117,7 @@
     "model_name": "XGBoost",
     "rmse": 1.2556,
     "mae": 0.7916,
-    "r2": -13976.6669
+    "r2": -13976.666
   },
   {
     "metric": "wind_speed_kmh",
@@ -147,48 +147,48 @@
     "metric": "temperature_c",
     "model_family": "Deep Learning",
     "model_name": "LSTM(32,1)",
-    "rmse": 11.1544,
-    "mae": 9.4186,
-    "r2": -11.8489
+    "rmse": 12.6956,
+    "mae": 10.383,
+    "r2": -15.645
   },
   {
     "metric": "relative_humidity",
     "model_family": "Deep Learning",
     "model_name": "LSTM(32,1)",
-    "rmse": 51.9868,
-    "mae": 48.758,
-    "r2": -6.7322
+    "rmse": 50.5346,
+    "mae": 47.202,
+    "r2": -6.3063
   },
   {
     "metric": "precipitation_mm",
     "model_family": "Deep Learning",
     "model_name": "LSTM(32,1)",
-    "rmse": 0.8734,
-    "mae": 0.5891,
-    "r2": -6762.5867
+    "rmse": 0.7418,
+    "mae": 0.5298,
+    "r2": -4878.7173
   },
   {
     "metric": "wind_speed_kmh",
     "model_family": "Deep Learning",
     "model_name": "LSTM(32,1)",
-    "rmse": 6.3345,
-    "mae": 5.2268,
-    "r2": 0.116
+    "rmse": 6.0121,
+    "mae": 4.9896,
+    "r2": 0.2037
   },
   {
     "metric": "uv_index",
     "model_family": "Deep Learning",
     "model_name": "LSTM(32,1)",
-    "rmse": 2.8555,
-    "mae": 2.039,
-    "r2": 0.3074
+    "rmse": 2.5749,
+    "mae": 1.9125,
+    "r2": 0.4368
   },
   {
     "metric": "aqi",
     "model_family": "Deep Learning",
     "model_name": "LSTM(32,1)",
-    "rmse": 96.7826,
-    "mae": 90.2758,
-    "r2": -9.2349
+    "rmse": 94.3599,
+    "mae": 88.3405,
+    "r2": -8.7289
   }
 ]

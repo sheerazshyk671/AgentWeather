@@ -1,12 +1,12 @@
 {
-  "timestamp": "2027-01-01T22:09:17.731600+00:00",
+  "timestamp": "2027-01-02T03:20:24.114444+00:00",
   "forecasts": {
-    "temperature_c": 20.03,
-    "relative_humidity": 69.55,
-    "precipitation_mm": 0.05,
-    "wind_speed_kmh": 16.79,
-    "uv_index": 0.0,
-    "aqi": 145.28
+    "temperature_c": 19.82,
+    "relative_humidity": 67.48,
+    "precipitation_mm": 0.06,
+    "wind_speed_kmh": 16.76,
+    "uv_index": 1.19,
+    "aqi": 148.73
   },
   "alerts_data": {
     "has_alerts": false,
